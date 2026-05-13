@@ -1,0 +1,14 @@
+{
+    "openapicopilot.systemPrompt": "",
+    "openapicopilot.expertMode.enabledState": "enabled",
+    "openapicopilot.expertMode.providerId": "1776085280858-eud31juzw",
+    "openapicopilot.expertMode.modelId": "c-claude-opus-4-7",
+    "openapicopilot.solutionProvider.enabledState": "global",
+    "openapicopilot.solutionProvider.providerId": "",
+    "openapicopilot.solutionProvider.modelId": "",
+    "openapicopilot.solutionProvider.reviewWithExpertState": "global",
+    "openapicopilot.promptEnhancement.enabledState": "global",
+    "openapicopilot.promptEnhancement.autoSendState": "global",
+    "openapicopilot.promptEnhancement.providerId": "",
+    "openapicopilot.promptEnhancement.modelId": ""
+}
